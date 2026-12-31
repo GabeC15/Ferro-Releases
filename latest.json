@@ -1,0 +1,28 @@
+{
+  "version": "0.1.0-beta.2",
+  "pub_date": "2026-12-31T20:42:56Z",
+  "notes": "Ferro Beta 2",
+  "platforms": {
+    "linux-x86_64": {
+      "url": "https://github.com/GabeC15/Ferro-Releases/releases/download/0.1.0-beta.2/ferro-linux-x86_64",
+      "sha256": "6083882ce1b6a7c5e67d5c80e79be5b850866af1aae8febb1d2a1b2a8da8e82b",
+      "size": 114260920,
+      "signature": "qcrHah4UwKp3lnRB49Crfgf7od9P/YyQaVIl3elOPFrqO+K5LwJiAf+JrBidqLG5zvdXw0WKVwAsR/SmvnEICg==",
+      "kind": "binary"
+    },
+    "macos-aarch64": {
+      "url": "https://github.com/GabeC15/Ferro-Releases/releases/download/0.1.0-beta.2/ferro-macos-aarch64",
+      "sha256": "501b1752f859c87976dd9c8604165f1cb68918443e1ae15a8dadd897d58980a6",
+      "size": 69529216,
+      "signature": "8mF1FnxbPC/C9xtOE3aN82twDONnfKZRBs8MJMc1wHaOzr+a+nzDjZ5Q9pj7Rv7/0sdhelncxYN9WugLXzZGDA==",
+      "kind": "binary"
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/GabeC15/Ferro-Releases/releases/download/0.1.0-beta.2/ferro-windows-x86_64.exe",
+      "sha256": "4c7e14b84084a48d03270cbb53a67a72725d00dfe7427d9861df4eb79d7880c6",
+      "size": 69801472,
+      "signature": "+WHrjR0ux30+HSymNWRsKaCxt1bk19HcavERRMx2umCcFOjAeBNY4xDs+mMxGMWhOJrUaLyKWQ+ZnACCTWKDDg==",
+      "kind": "binary"
+    }
+  }
+}
